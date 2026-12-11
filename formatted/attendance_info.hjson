@@ -1,13 +1,6 @@
 [
   {
     day: "1"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    core: "30"
-  }
-  {
-    day: "1"
     start_time: 2027-02-06 00:00:00
     end_time: 2027-02-19 23:59:59
     attendance_type: "2"
@@ -29,13 +22,6 @@
   }
   {
     day: "2"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    item_ids: 45-200
-  }
-  {
-    day: "2"
     start_time: 2027-02-06 00:00:00
     end_time: 2027-02-19 23:59:59
     attendance_type: "2"
@@ -57,13 +43,6 @@
   }
   {
     day: "3"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    prize_id: "2702"
-  }
-  {
-    day: "3"
     start_time: 2027-02-06 00:00:00
     end_time: 2027-02-19 23:59:59
     attendance_type: "2"
@@ -85,13 +64,6 @@
   }
   {
     day: "4"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    item_ids: 1-5
-  }
-  {
-    day: "4"
     start_time: 2027-02-06 00:00:00
     end_time: 2027-02-19 23:59:59
     attendance_type: "2"
@@ -110,13 +82,6 @@
     end_time: 2027-10-14 23:59:59
     attendance_type: "2"
     item_ids: 1-5
-  }
-  {
-    day: "5"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    item_ids: 3-5
   }
   {
     day: "5"
@@ -141,13 +106,6 @@
   }
   {
     day: "6"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    item_ids: 41-30
-  }
-  {
-    day: "6"
     start_time: 2027-02-06 00:00:00
     end_time: 2027-02-19 23:59:59
     attendance_type: "2"
@@ -166,13 +124,6 @@
     end_time: 2027-10-14 23:59:59
     attendance_type: "2"
     item_ids: 41-30
-  }
-  {
-    day: "7"
-    start_time: 2026-10-01 00:00:00
-    end_time: 2026-10-14 23:59:59
-    attendance_type: "2"
-    item_ids: 100297-1
   }
   {
     day: "7"
